@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/nsl_kdd/
+data/cicids2017/
+results/
